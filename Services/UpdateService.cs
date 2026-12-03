@@ -8,7 +8,7 @@ public record LauncherUpdateInfo(string Version, string DownloadUrl, string File
 
 public static class UpdateService
 {
-    private const string LatestReleaseApi = "https://api.github.com/repos/KurosagiStar/Kuro-Launcher/releases/latest";
+    private const string LatestReleaseApi = "https://api.github.com/repos/KurosagiStar/KuroLauncher/releases/latest";
     private static readonly HttpClient Http = new() { Timeout = TimeSpan.FromMinutes(5) };
 
     static UpdateService()
