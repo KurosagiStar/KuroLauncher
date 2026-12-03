@@ -323,7 +323,7 @@
                   <Grid ColumnDefinitions="*,Auto">
                     <StackPanel Grid.Column="0" Spacing="3" VerticalAlignment="Center">
                       <TextBlock Text="Actualizaciones del launcher" FontSize="14" FontWeight="SemiBold" Foreground="White" />
-                      <TextBlock x:Name="UpdateStatusText" Text="Versión actual: v1.0.0 · GitHub (KurosagiStar/KuroLauncher)" FontSize="11.5" Foreground="{StaticResource TextMuted}" />
+                      <TextBlock x:Name="UpdateStatusText" Text="Versión actual: v1.0.8 · GitHub (KurosagiStar/Kuro-Launcher)" FontSize="11.5" Foreground="{StaticResource TextMuted}" />
                     </StackPanel>
                     <Button x:Name="CheckUpdateBtn" Grid.Column="1" Classes="glass-btn" Click="CheckLauncherUpdate_Click">
                       <StackPanel Orientation="Horizontal" Spacing="6">

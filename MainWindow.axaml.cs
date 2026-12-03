@@ -79,7 +79,7 @@ public partial class MainWindow : Window
         _savedSettings = StoreService.LoadSettings();
         _draftSettings = _savedSettings.Clone();
         _instancesViewMode = string.IsNullOrWhiteSpace(_savedSettings.InstancesViewMode) ? "grid" : _savedSettings.InstancesViewMode;
-        UpdateStatusText.Text = $"Versión actual: v{UpdateService.CurrentVersion} · GitHub (KurosagiStar/KuroLauncher)";
+        UpdateStatusText.Text = $"Versión actual: v{UpdateService.CurrentVersion} · GitHub (KurosagiStar/Kuro-Launcher)";
         UpdateInstancesViewButtons();
         SyncSettingsControlsFromDraft();
         ApplyBackgroundPreview(_draftSettings);
